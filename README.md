@@ -16,7 +16,7 @@ THINGS THAT LIVE IN THE KENNEL (separate products, sibling dirs):
   └─ fetch      — brings it pretty (aesthetic pages bus) :25242
 ```
 
-## Monitor-role contract (estate-wide)
+## Monitor-role contract (Pens-wide)
 
 `leftHorizontalMonitor` = DP-1 · `rightVerticalMonitor` = DP-2 (portrait) ·
 `agentMonitor` = :99. Roles resolve via `../ww/bin/monitor-role.sh`.
